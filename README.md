@@ -1,5 +1,6 @@
 # Apa yang Membuat Anggur Merah Berkualitas?
 
+mohon maaf bu ralat pada link google collab di classroom, yang benar yang ini : https://colab.research.google.com/drive/11L-fip1TgdeZyqllk1VeiwXlkNA_cKaA?usp=sharing
 Analisis aljabar linear pada 1.599 sampel anggur merah Vinho Verde, Portugal: matriks korelasi, regresi least squares (normal equation), VIF, PCA, SVD, dan Principal Component Regression (PCR). Perhitungan utama ditulis dengan NumPy.
 
 ## Anggota
